@@ -10,8 +10,8 @@ frontend/dist/
 Thumbs.db
 
 # Legacy / local archive / env
-devtrack/
-devtrack.zip
+/devtrack/
+/devtrack.zip
 .postman/
 postman/
 .env
