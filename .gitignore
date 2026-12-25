@@ -1,0 +1,18 @@
+# Build artifacts & dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Legacy / local archive / env
+devtrack/
+devtrack.zip
+.postman/
+postman/
+.env
+*.log
